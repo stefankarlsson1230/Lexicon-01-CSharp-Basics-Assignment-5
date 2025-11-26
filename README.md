@@ -19,3 +19,20 @@ present the result.
 - Sort the result and present them in order of appearance.
 
 ## My Comments
+Thanks to the DateTime.DayOfWeek property, this assignment was rather simple. I checked
+the weekday of the first of january for every year between 2000 and 2399 (400 years) 
+and collected and counted them in a Dictionary<DayOfWeek, int>. My sorting of the 
+result was a bit messy, since a dictionary can't be sorted on the value part. 
+I choose to find the max and min values and then printing the results while looping 
+through this interval.
+
+When checking with ChatGPT for improvements, it did suggets using LINQ in the following
+way:
+```
+	foreach (var item in weekDays.OrderByDescending(item => item.value))
+	{
+		Console.WriteLine($"{item.Key,-10} {item.Value}");
+	}
+```
+This would have been slicker, but since I dind't see this solution, I keep my simpler 
+version.
