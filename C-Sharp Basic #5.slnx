@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path="README.md" />
+    <File Path="weekdays.PNG" />
   </Folder>
   <Project Path="C-Sharp Basic #5/C-Sharp Basic #5.csproj" />
 </Solution>

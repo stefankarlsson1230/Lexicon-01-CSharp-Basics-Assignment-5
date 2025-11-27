@@ -36,3 +36,7 @@ way:
 ```
 This would have been slicker, but since I dind't see this solution, I keep my simpler 
 version.
+
+My results below.
+
+![results](weekdays)
